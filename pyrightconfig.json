@@ -1,0 +1,12 @@
+{
+  "venvPath": ".",
+  "venv": ".venv",
+  "plugins": [
+    {
+      "name": "mypy_django_plugin.main",
+      "settings": {
+        "django_settings_module": "config.settings"
+      }
+    }
+  ]
+}
